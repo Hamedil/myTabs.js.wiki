@@ -96,6 +96,9 @@ And so on ..<br>
   background-color: #00a8ff;
 }
 ````````
+One more idea:<br>
+To select the default switch that will be activated (shown) when the page is loaded add '.default' css class to the switch that you want it to be active when the page is loaded.
+```````` <li><a data-switch="tab1" class="myTabs_switch default" href="#tab1">Tab 1</a></li> ````````
 
 PS: I did not create this documentation my self, Thankfully [these](http://www.jqueryscript.net/other/jQuery-Tabbing-Plugin-URL-Hash-Support.html) guys created it for me. THANK YOU 👍
 
