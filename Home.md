@@ -1,6 +1,9 @@
 ![](https://i.suar.me/BjPGB)
 
-**myTabs.js is a simple, easy-to-style jQuery tabbing plugin to switch between tabbed content by clicking on the associated tab navigation. Also supports hashChange event that allows to open tabs by passing hash on url.**
+## [Live Preview Here](http://hamedadil.com/mytabs-js) 
+<br>
+myTabs.js is a simple, easy-to-style jQuery tabbing plugin to switch between tabbed content by clicking on the associated tab navigation. Also supports hashChange event that allows to open tabs by passing hash on url.
+
 ### How to use it:
 
 1. Create the tabbed content sections as follow.
